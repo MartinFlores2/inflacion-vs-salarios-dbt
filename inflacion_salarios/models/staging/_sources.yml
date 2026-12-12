@@ -1,0 +1,9 @@
+version: 2
+
+sources:
+  - name: inflacion_bronze
+    database: workspace
+    schema: inflacion_bronze
+    tables:
+      - name: salarios_raw
+      - name: ipc_raw
