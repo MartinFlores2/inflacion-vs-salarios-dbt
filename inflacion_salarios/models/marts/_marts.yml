@@ -1,0 +1,20 @@
+version: 2
+
+models:
+  - name: fct_salario_real
+    description: "Índice de salario real (salarios / IPC nacional), base 100 en el primer mes común (diciembre 2016). Un mes por fila."
+    columns:
+      - name: mes
+        description: "Primer día del mes."
+        data_tests:
+          - unique
+          - not_null
+      - name: indice_salarios
+        data_tests:
+          - not_null
+      - name: indice_ipc
+        data_tests:
+          - not_null
+      - name: salario_real
+        data_tests:
+          - not_null
